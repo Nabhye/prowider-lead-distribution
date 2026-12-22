@@ -6,10 +6,11 @@ live, and subscriptions are activated only by a verified, idempotent payment web
 
 | | |
 |---|---|
-| **Live demo** | `<add your deployed URL here>` |
+| **Live demo** | https://prowider-leads-nabhye.vercel.app |
+| **Repository** | https://github.com/Nabhye/prowider-lead-distribution |
 | **Test tools password** | shared separately with evaluators (`TEST_TOOLS_PASSWORD`) |
 
-**Pages:** `/request-service` (public form) · `/dashboard` (all 8 providers, live) · `/test-tools` (password-protected test panel)
+**Pages:** [`/request-service`](https://prowider-leads-nabhye.vercel.app/request-service) (public form) · [`/dashboard`](https://prowider-leads-nabhye.vercel.app/dashboard) (all 8 providers, live) · [`/test-tools`](https://prowider-leads-nabhye.vercel.app/test-tools) (password-protected test panel)
 
 ---
 
